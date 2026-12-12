@@ -33,7 +33,7 @@ North Sikkim is located in the Eastern Himalayan region of India. The study area
 ### Study Area Location Map
 
 <p align="center">
-  <img src="OUTPUTS/Study_Area_Locator_North_Sikkim.png" width="850" alt="North Sikkim Study Area Location Map">
+  <img src="Outputs/Study_Area_Locator_North_Sikkim.png" width="850" alt="North Sikkim Study Area Location Map">
 </p>
 
 ---
@@ -66,7 +66,7 @@ The project follows a DEM-based hydrological processing workflow.
 ### Methodology Diagram
 
 <p align="center">
-  <img src="DOCUMENTS/Methodology_Diagram_North_Sikkim.png" width="950" alt="North Sikkim GIS Methodology Diagram">
+  <img src="Outputs/Methodology_Diagram_North_Sikkim.png" width="950" alt="North Sikkim GIS Methodology Diagram">
 </p>
 
 ### Processing Workflow
@@ -97,31 +97,31 @@ The following maps represent the major terrain and hydrological outputs of the p
 ### 6.1 Digital Elevation Model (DEM) and Hillshade
 
 <p align="center">
-  <img src="OUTPUTS/DEM_Hillshade_North_Sikkim.png" width="900" alt="North Sikkim DEM and Hillshade">
+  <img src="Outputs/DEM_Hillshade_North_Sikkim.png" width="900" alt="North Sikkim DEM and Hillshade">
 </p>
 
 ### 6.2 Slope Analysis Map
 
 <p align="center">
-  <img src="OUTPUTS/Slope_Map_North_Sikkim.jpg" width="900" alt="North Sikkim Slope Map">
+  <img src="Outputs/Slope_Map_North_Sikkim.jpg" width="900" alt="North Sikkim Slope Map">
 </p>
 
 ### 6.3 Drainage Density Map
 
 <p align="center">
-  <img src="OUTPUTS/Drainage_Density_Map_North_Sikkim.jpg" width="900" alt="North Sikkim Drainage Density Map">
+  <img src="Outputs/Drainage_Density_Map_North_Sikkim.jpg" width="900" alt="North Sikkim Drainage Density Map">
 </p>
 
 ### 6.4 Stream Order Classification Map
 
 <p align="center">
-  <img src="OUTPUTS/Stream_Order_Map_North_Sikkim.jpg" width="900" alt="North Sikkim Strahler Stream Order Map">
+  <img src="Outputs/Stream_Order_Map_North_Sikkim.jpg" width="900" alt="North Sikkim Strahler Stream Order Map">
 </p>
 
 ### 6.5 Watershed Delineation Map
 
 <p align="center">
-  <img src="OUTPUTS/Watershed_Delineation_North_Sikkim.jpg" width="900" alt="North Sikkim Watershed Delineation Map">
+  <img src="Outputs/Watershed_Delineation_North_Sikkim.jpg" width="900" alt="North Sikkim Watershed Delineation Map">
 </p>
 
 ---
@@ -151,7 +151,7 @@ Watershed delineation identifies drainage basins and sub-basins based on topogra
 ### Integrated Hydrological Analysis
 
 <p align="center">
-  <img src="OUTPUTS/Integrated_Hydrological_Analysis_North_Sikkim.jpg" width="950" alt="Integrated Hydrological Analysis of North Sikkim">
+  <img src="Outputs/Integrated_Hydrological_Analysis_North_Sikkim.jpg" width="950" alt="Integrated Hydrological Analysis of North Sikkim">
 </p>
 
 ---
